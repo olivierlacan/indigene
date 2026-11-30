@@ -1,4 +1,13 @@
 {
+  "ailanthus-altissima": {
+    "taxonId": 57278,
+    "photoId": 148499118,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148499118/square.jpeg",
+    "observer": "Miguel Afonso",
+    "license": "cc-by-nc",
+    "attribution": "(c) Miguel Afonso, some rights reserved (CC BY-NC), uploaded by Miguel Afonso",
+    "color": "#70664a"
+  },
   "ardisia-elliptica": {
     "taxonId": 158587,
     "photoId": 39977935,

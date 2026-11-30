@@ -139,18 +139,10 @@
     },
     {
       "subject": "invasive",
-      "id": "ailanthus-altissima",
-      "name": "Ailanthus altissima",
-      "taxonId": 57278,
-      "reason": "chosen photo 21400202 is all rights reserved",
-      "gallery": "https://www.inaturalist.org/taxa/57278/browse_photos"
-    },
-    {
-      "subject": "invasive",
       "id": "alliaria-petiolata",
       "name": "Alliaria petiolata",
       "taxonId": 56061,
-      "reason": "chosen photo 189247854 is all rights reserved",
+      "reason": "chosen photo 3542548 is cc-by-nc-nd",
       "gallery": "https://www.inaturalist.org/taxa/56061/browse_photos"
     },
     {
@@ -264,14 +256,6 @@
       "taxonId": 47406,
       "reason": "chosen photo 79942240 is all rights reserved",
       "gallery": "https://www.inaturalist.org/taxa/47406/browse_photos"
-    },
-    {
-      "subject": "lookalike",
-      "id": "ailanthus-altissima",
-      "name": "Ailanthus altissima",
-      "taxonId": 57278,
-      "reason": "chosen photo 21400202 is all rights reserved",
-      "gallery": "https://www.inaturalist.org/taxa/57278/browse_photos"
     },
     {
       "subject": "lookalike",

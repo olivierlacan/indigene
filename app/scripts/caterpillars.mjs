@@ -20,9 +20,16 @@
 // only the members iNaturalist has seen in the region count. The page says
 // which species the picture shows.
 //
+// **"Larva" is somebody's annotation, and some are wrong.** The first shortlist
+// had adults on flowers and one robin in it: a sighting with several
+// photographs, or a slip of the thumb. That is why no photograph ships unpicked,
+// and why a season needs `MIN_SEASON_RECORDS` sightings before it is printed —
+// at a dozen, the mistakes are the signal.
+//
 // Writes `data/sources/caterpillars/<region>.json` (the evidence, a row per
 // line) and `app/src/data/caterpillar-seasons.json` (what ships). `--apply`
-// only rebuilds `app/src/data/caterpillar-photos.json` from the picks.
+// only rebuilds `app/src/data/caterpillar-photos.json` from the picks;
+// `--offline` only rebuilds the seasons from the evidence already on disk.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -32,7 +39,6 @@ import { snapshotJson } from "./_snapshot-json.mjs";
 import { withSeeds } from "./_regions.mjs";
 import { askedNames } from "./_fauna.mjs";
 import { studyOfCitation } from "./_globi.mjs";
-import { MIN_SEASON_RECORDS, seasonRow } from "./_caterpillars.mjs";
 
 requireProxyAwareFetch("caterpillars");
 
@@ -54,8 +60,9 @@ const SHORTLIST = 8;
 const args = process.argv.slice(2);
 const regionId = args.includes("--region") ? args[args.indexOf("--region") + 1] : null;
 const applyOnly = args.includes("--apply");
+const offline = args.includes("--offline");
 if (!regionId) {
-  console.error("usage: npm run caterpillars -- --region <id> [--apply]");
+  console.error("usage: npm run caterpillars -- --region <id> [--apply | --offline]");
   process.exit(2);
 }
 
@@ -78,6 +85,7 @@ const qs = (o) => new URLSearchParams(Object.entries(o).map(([k, v]) => [k, Stri
 const loader = await openLoader();
 const { WILDLIFE, SUPPORT } = await loader.load("/src/data/wildlife.ts");
 const { REGIONS: RAW } = await loader.load("/src/data/regions.ts");
+const { MIN_SEASON_RECORDS, seasonRow } = await loader.load("/src/lib/caterpillar-season.ts");
 const REGIONS = await withSeeds(RAW);
 await loader.close();
 
@@ -205,6 +213,30 @@ async function applyPicks() {
   console.log(`${Object.keys(picks[regionId] ?? {}).length} picked photographs written for ${regionId}`);
 }
 
+/** What ships: the months, for the animals with enough sightings to say. */
+function writeSeasons(byAnimal, checked) {
+  const shipped = existsSync(SEASONS) ? JSON.parse(readFileSync(SEASONS, "utf8")) : { regions: {} };
+  shipped.regions[regionId] = { checked, animals: Object.fromEntries(Object.entries(byAnimal).sort(([a], [b]) => a.localeCompare(b))) };
+  // One animal per line, so a recount is a one-line diff.
+  const body = Object.entries(shipped.regions).map(([id, r]) =>
+    `    ${JSON.stringify(id)}: {\n      "checked": ${JSON.stringify(r.checked)},\n      "animals": {\n` +
+    Object.entries(r.animals).map(([a, row]) => `        ${JSON.stringify(a)}: ${JSON.stringify(row)}`).join(",\n") +
+    "\n      }\n    }").join(",\n");
+  writeFileSync(SEASONS, `{\n  "regions": {\n${body}\n  }\n}\n`);
+}
+
+if (offline) {
+  const doc = JSON.parse(readFileSync(join(OUT_DIR, `${regionId}.json`), "utf8"));
+  const byAnimal = {};
+  for (const row of doc.animals) {
+    const season = seasonRow(row.months, row.species.map((sp) => sp.name), Boolean(animalById.get(row.animal).members?.length));
+    if (season) byAnimal[row.animal] = season;
+  }
+  writeSeasons(byAnimal, doc.checked);
+  console.log(`${Object.keys(byAnimal).length} seasons rebuilt from the evidence of ${doc.checked}`);
+  process.exit(0);
+}
+
 if (applyOnly) {
   await applyPicks();
   process.exit(0);
@@ -275,8 +307,5 @@ writeFileSync(
   join(OUT_DIR, `${regionId}.json`),
   snapshotJson({ region: regionId, checked, box: BOX, source: "iNaturalist research-grade observations annotated Life Stage: Larva; GloBI interaction records", animals: rows }, "animals"),
 );
-
-const shipped = existsSync(SEASONS) ? JSON.parse(readFileSync(SEASONS, "utf8")) : { regions: {} };
-shipped.regions[regionId] = { checked, animals: Object.fromEntries(Object.entries(seasons).sort(([a], [b]) => a.localeCompare(b))) };
-writeFileSync(SEASONS, `${JSON.stringify(shipped)}\n`);
+writeSeasons(seasons, checked);
 console.log(`\n${rows.length} animals · ${Object.keys(seasons).length} with a season to show · ${regionId}`);

@@ -10,11 +10,11 @@ describe("seasonRow", () => {
   });
 
   it("ships the months and the total once there are enough", () => {
-    expect(seasonRow(year({ 6: 4, 7: 6 }), ["Papilio rutulus"], false)).toEqual({ months: year({ 6: 4, 7: 6 }), total: 10 });
+    expect(seasonRow(year({ 6: 14, 7: 16 }), ["Papilio rutulus"], false)).toEqual({ months: year({ 6: 14, 7: 16 }), total: 30 });
   });
 
   it("names the species only for a group", () => {
-    const row = seasonRow(year({ 5: 12 }), ["Ochlodes sylvanoides", "Cercyonis pegala"], true);
+    const row = seasonRow(year({ 5: 40 }), ["Ochlodes sylvanoides", "Cercyonis pegala"], true);
     expect(row?.species).toEqual(["Ochlodes sylvanoides", "Cercyonis pegala"]);
   });
 });

@@ -6,8 +6,11 @@
 // is there. The script that asks and the page that shows share them from here.
 
 /** Fewer caterpillar sightings than this in a region is anecdote, not a
- *  season: two photographs in July do not mean "look in July". */
-export const MIN_SEASON_RECORDS = 10;
+ *  season. The life-stage tag is an observer's, and some are wrong: of the
+ *  sixteen "larva" sightings of the Northwest's grass skippers, the ones
+ *  looked at were adults on flowers, all in July. At thirty the mistakes stop
+ *  deciding the answer. */
+export const MIN_SEASON_RECORDS = 30;
 
 /** A month is "in season" when it holds at least this share of the busiest
  *  month's sightings — enough to drop a lone November straggler. */

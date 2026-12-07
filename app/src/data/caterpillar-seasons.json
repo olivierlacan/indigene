@@ -1,0 +1,21 @@
+{
+  "regions": {
+    "pnw": {
+      "checked": "2026-12-07",
+      "animals": {
+        "american-lady": {"months":[1,0,0,0,1,2,2,13,8,8,3,0],"total":38},
+        "anise-swallowtail": {"months":[0,0,1,0,35,113,92,172,102,22,4,0],"total":541},
+        "california-tortoiseshell": {"months":[0,0,0,0,35,21,32,1,1,0,0,0],"total":90},
+        "ceanothus-silkmoth": {"months":[0,0,0,0,0,6,36,66,22,5,2,0],"total":137},
+        "gray-hairstreak": {"months":[0,0,0,0,2,13,10,14,6,2,0,0],"total":47},
+        "lorquins-admiral": {"months":[0,0,0,8,63,32,26,7,0,0,0,0],"total":136},
+        "monarch": {"months":[0,0,0,0,5,28,32,34,28,1,0,0],"total":128},
+        "mourning-cloak": {"months":[0,0,0,0,15,47,64,31,4,0,0,1],"total":162},
+        "painted-lady": {"months":[0,0,0,1,31,37,16,7,0,0,0,0],"total":92},
+        "polyphemus-moth": {"months":[0,1,0,1,0,3,19,163,422,42,3,0],"total":654},
+        "western-tiger-swallowtail": {"months":[0,0,0,0,1,1,18,52,77,6,0,0],"total":155},
+        "white-lined-sphinx": {"months":[0,0,2,0,12,109,45,26,37,18,2,0],"total":251}
+      }
+    }
+  }
+}

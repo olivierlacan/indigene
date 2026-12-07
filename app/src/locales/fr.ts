@@ -3465,6 +3465,8 @@ export const fr: Dict = {
   "howto.src.rhsPlanting": "un trou pas plus profond que les racines ; tasser doucement",
   "howto.src.seattleTrees": "un fond de trou ferme, et rien d'ajouté",
   "howto.src.csuPlanting": "laisser l'eau tasser la terre",
+  "howto.src.ucMulch": "les copeaux en surface ne privent pas les racines d'azote",
+  "howto.src.antieau": "un intendant forestier de Seattle défend les copeaux dans le trou ; un essai d'auteur, pas une étude",
   "howto.src.psuBuffers": "le désherbage décide de la survie d'une plantation",
   "howto.src.kcHogweed": "la sève de la berce du Caucase et le soleil",
   "howto.src.kcPractices": "quelles parties de plante vont à la poubelle",

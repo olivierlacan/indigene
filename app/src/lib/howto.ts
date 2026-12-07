@@ -59,6 +59,18 @@ export const SOURCES: GuideSource[] = [
   // "cuttings can easily re-root"; "Before leaving site, remove plants and mud
   // from boots with a stiff brush".
   { id: "gsp", name: "Green Seattle Partnership — Forest Steward Field Guide", url: "https://www.greenseattle.org/forest-steward-field-guide" },
+  // The 2007 review (J. Environ. Hort. 25(4): 239–249), as excerpted by UC;
+  // the journal's own page refuses a plain fetch. Read 7 December 2026:
+  // "Neither nitrogen immobilization nor growth suppression occurs as a
+  // result of using woody materials for mulch." That is chips on top.
+  { id: "ucMulch", name: "Chalker-Scott 2007 — Impact of Mulches on Landscape Plants and the Environment, excerpt (University of California Cooperative Extension)", url: "https://ccfruitandnuts.ucanr.edu/sites/default/files/2011-03/80212.pdf" },
+  // The reasoning behind Green Seattle's chips-in-the-hole, by one of its
+  // forest stewards. An essay, not a trial: "adding one 5-gallon bucket
+  // (approximately 1 cubic foot) of wood chips to the hole, aggressively
+  // mixing those chips with soil in the hole". Orchard trials of tilled-in
+  // chips (Jahanzad et al. 2020, PLoS ONE) found early nitrogen tie-up, so
+  // the page keeps this as one group's practice and no more.
+  { id: "antieau", name: "Antieau 2023 — Wood Chips as a Soil Amendment (manuscript)", url: "https://gonativesnursery.com/data/Antieau%20WOOD%20IN%20SOIL%20Manuscript%20June%202023.pdf" },
   // "It is much better for root establishment to remove as much of the
   // container material as possible before the plant is installed."
   { id: "wsuFragile", name: "Chalker-Scott — The Myth of Fragile Roots (Washington State University)", url: "https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/403/2015/03/fragile-roots.pdf" },
@@ -255,7 +267,7 @@ export const GUIDES: Guide[] = [
         fig("mound", "howto.pots.hole.fig"),
         list("ol", "howto.pots.hole.li", 4),
       ] },
-      { id: "finish", sources: ["wsuFs047", "csuPlanting", "gsp", "isa"], blocks: [
+      { id: "finish", sources: ["wsuFs047", "csuPlanting", "gsp", "isa", "ucMulch", "antieau"], blocks: [
         list("ul", "howto.pots.finish.li", 3),
         note("info", "howto.pots.finish.note"),
       ] },

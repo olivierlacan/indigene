@@ -3549,6 +3549,8 @@ export const en = {
   "howto.src.rhsPlanting": "hole no deeper than the roots; firm gently",
   "howto.src.seattleTrees": "a firm hole bottom, and nothing added",
   "howto.src.csuPlanting": "let water settle the soil",
+  "howto.src.ucMulch": "wood chips on top don't starve roots of nitrogen",
+  "howto.src.antieau": "a Seattle steward's case for chips in the hole; an essay, not a trial",
   "howto.src.psuBuffers": "weeding decides whether a planting survives",
   "howto.src.kcHogweed": "giant hogweed sap and sunlight",
   "howto.src.kcPractices": "which plant parts go in the trash",

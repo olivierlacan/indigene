@@ -22,6 +22,9 @@ import { lookalikesForPlant } from "../lib/lookalikes";
 import { ornamentalsForPlant } from "../lib/alternatives";
 import { latPlain, lonPlain } from "../lib/plain";
 import { wildlifeByKind } from "../components/wildlife-chips";
+import { caterpillarList } from "../components/caterpillars";
+import { caterpillarWhy } from "../components/roster-controls";
+import { caterpillarsForPlant } from "../lib/caterpillars";
 import { SCORE_KEYS, scoreLabel, propagationMethod, sunLabel } from "../lib/plain";
 import { confidenceMeter, CONFIDENCE_ROUTE } from "../components/confidence-meter";
 import { techniqueFor, techniqueHref } from "../lib/planting";
@@ -61,7 +64,7 @@ import { richText } from "../components/rich-text";
 // route. Every heading shows the mark that hands it over
 // (`components/anchor-head.ts`). Listed in the order they appear in the phone
 // stack.
-const SECTIONS = ["needs", "resilience", "ecosystem", "nearby", "propagation", "spot", "sources", "references"] as const;
+const SECTIONS = ["needs", "resilience", "ecosystem", "caterpillars", "nearby", "propagation", "spot", "sources", "references"] as const;
 
 type Section = (typeof SECTIONS)[number];
 const sectionDomId = (s: Section): string => `sec-${s}`;
@@ -171,6 +174,7 @@ export async function renderPlant(main: HTMLElement, param?: string): Promise<((
         needsSection(plant, region.meta.id),
         ...(resilienceSection(plant, region.meta.id) ?? []),
         ecosystemSection(plant, entries, region.meta.id, section === "ecosystem"),
+        caterpillarsSection(entries),
         nearby,
         propagationSection(plant, region.meta.id),
       ]),
@@ -897,6 +901,21 @@ function ecosystemSection(p: Plant, entries: PlantEntry[], regionId: string, exp
     el("p", { class: "section-prose" }, richText(prose(p, "givesNote", regionId))),
     ...(feeds ? [feeds] : []),
     el("ul", { class: "score-list score-list-folding" }, scoreParts),
+  ]);
+}
+
+/**
+ * "Caterpillars to look for" — the young of every butterfly and moth this
+ * plant raises, as the gardener will find them: on a leaf, looking nothing like
+ * the adult in the photograph above. Null where the plant raises none, or its
+ * region hasn't been asked about them yet (`lib/caterpillars.ts`).
+ */
+function caterpillarsSection(entries: PlantEntry[]): HTMLElement | null {
+  const list = caterpillarList(caterpillarsForPlant(entries.map((e) => ({ regionId: e.region.meta.id, plantId: e.plant.id }))));
+  if (!list) return null;
+  return sectionCard("caterpillars", `🐛 ${t("caterpillar.listTitle")}`, [
+    el("p", { class: "obs-section-lede" }, [t("caterpillar.listLede"), " ", caterpillarWhy()]),
+    list,
   ]);
 }
 

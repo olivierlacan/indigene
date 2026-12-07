@@ -54,6 +54,7 @@
 // stay plain and answer everywhere.
 import type { AlternativeLink, Invasive, InvasiveMark, InvasiveRemoval, Lookalike, LookalikeLink, Ornamental, Plant, SupportLink, SwapEdge, TellApart, Wildlife } from "../types";
 import { getLang } from "./i18n";
+import { CATERPILLARS } from "../data/caterpillars";
 
 /** The prose fields on a plant row that a locale may override. */
 export type ProseField = "nativeNote" | "careNote" | "givesNote";
@@ -66,6 +67,8 @@ export interface TaxonProse {
   propagationNote?: string;
   /** Wildlife only: the "what it is and why it matters" paragraph. */
   blurb?: string;
+  /** Wildlife only: what its caterpillar looks like (`data/caterpillars.ts`). */
+  caterpillar?: string;
   /** Pavement pioneers: the harsh place this plant shrugs off, here
    *  (`PioneerEntry.note`). Region-qualified like the rest — coyote brush on a
    *  Los Angeles freeway bank and on a Monterey building site are two
@@ -184,6 +187,11 @@ export function propagationNote(p: Plant, regionId?: string): string {
 
 export function wildlifeBlurb(w: Wildlife): string {
   return entry(w.latin ?? `#${w.id}`)?.blurb ?? w.blurb;
+}
+
+/** What an animal's caterpillar looks like and where on the plant it is. */
+export function caterpillarText(w: Wildlife): string {
+  return entry(w.latin ?? `#${w.id}`)?.caterpillar ?? CATERPILLARS[w.id]?.text ?? "";
 }
 
 // ---- Openings ----

@@ -76,6 +76,7 @@
     "wildlife:native": "NODE_USE_ENV_PROXY=1 node scripts/check-wildlife-native.mjs",
     "wildlife:ties": "NODE_USE_ENV_PROXY=1 node scripts/check-wildlife-ties.mjs",
     "wildlife:gaps": "node scripts/wildlife-gaps.mjs",
+    "caterpillars": "NODE_USE_ENV_PROXY=1 node scripts/caterpillars.mjs",
     "maps:coverage": "NODE_USE_ENV_PROXY=1 node scripts/build-region-maps.mjs --coverage-only",
     "fuzz": "FC_RUNS=20000 vitest run src/lib/inputs.property.test.ts"
   },

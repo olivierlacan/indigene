@@ -76,17 +76,17 @@
   },
   "echo-azure": {
     "pnw": {
-      "photoId": 19516476,
-      "observationId": 13322715,
-      "observer": "liamsingh",
+      "photoId": 20678334,
+      "observationId": 13983941,
+      "observer": "thomasbarbin",
       "license": "cc-by-nc",
-      "attribution": "(c) Liam Singh, some rights reserved (CC BY-NC)",
-      "observedOn": "2018-06-10",
+      "attribution": "(c) Thomas Barbin, some rights reserved (CC BY-NC)",
+      "observedOn": "2018-07-01",
       "place": "Capital, BC, Canada",
       "taxonName": "Celastrina echo",
-      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19516476/square.jpeg",
-      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19516476/medium.jpeg",
-      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19516476/large.jpeg"
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20678334/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20678334/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20678334/large.jpg"
     }
   },
   "gray-hairstreak": {

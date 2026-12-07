@@ -20,6 +20,7 @@ import { caterpillarText, lead } from "../lib/prose";
 import { commonName, regionShort } from "../lib/names";
 import { REGIONS } from "../lib/plants";
 import { loadPhoto, budget } from "../lib/photo";
+import { wildlifePhotoFor } from "../lib/hero-photo";
 import { fmtNumber, monthName, t } from "../lib/i18n";
 import { heroFigure } from "./hero-figure";
 import { citation } from "./citation";
@@ -39,14 +40,11 @@ function thumb(entry: CaterpillarEntry): HTMLElement {
   return box;
 }
 
-/** "May to August" with a calendar beside it, or nothing when the count was
+/** "May to August", or nothing when the count was
  *  too thin to print. */
 function seasonLine(season: CaterpillarSeason | undefined): HTMLElement | null {
   if (!season) return null;
-  return el("div", { class: "caterpillar-when" }, [
-    el("span", { "aria-hidden": "true" }, "🗓 "),
-    seasonText(season),
-  ]);
+  return el("span", { class: "caterpillar-when" }, seasonText(season));
 }
 
 /**
@@ -85,11 +83,14 @@ export function caterpillarSection(entry: CaterpillarEntry): HTMLElement {
   const w = entry.wildlife;
   const region = REGIONS.find((r) => r.meta.id === entry.regionId);
   const where = region ? regionShort(region.meta) : entry.regionId;
+  // iNaturalist's own picture of a species is sometimes its caterpillar, and
+  // then the page already opens with this photograph: once is enough.
+  const photo = entry.photo && wildlifePhotoFor(w.id, entry.regionId)?.photoId !== entry.photo.photoId ? entry.photo : undefined;
   const pictured = entry.photo?.taxonName && entry.photo.taxonName !== w.latin ? entry.photo.taxonName : null;
   return el("section", { class: "card caterpillar-card", id: "caterpillar", style: "margin-top:1rem" }, [
     el("h3", { style: "margin:0 0 0.5rem" }, [el("span", { "aria-hidden": "true" }, "🐛 "), t("caterpillar.title")]),
     el("div", { class: "caterpillar-body" }, [
-      entry.photo ? heroFigure(entry.photo, t("caterpillar.photoName", { animal: commonName(w) }), entry.photo.taxonName ?? w.latin ?? commonName(w)) : null,
+      photo ? heroFigure(photo, t("caterpillar.photoName", { animal: commonName(w) }), photo.taxonName ?? w.latin ?? commonName(w)) : null,
       el("div", {}, [
         el("p", { style: "margin:0" }, caterpillarText(w)),
         pictured ? el("p", { class: "caterpillar-pictured" }, [t("caterpillar.pictured"), el("i", {}, pictured)]) : null,

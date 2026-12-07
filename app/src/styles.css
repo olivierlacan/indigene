@@ -6052,6 +6052,67 @@ a.zone-chip-link:hover, a.zone-chip-link:focus-visible { color: var(--focus); bo
   opacity: 0.85;
 }
 
+/* Caterpillars to look for: one row per animal on a plant's page, each a link
+   to the animal's own page. The whole row is the tap target. */
+.caterpillar-list {
+  display: grid;
+  gap: 0.5rem;
+}
+.caterpillar-row {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  padding: 0.55rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.caterpillar-row:hover {
+  border-color: var(--line-strong);
+}
+.caterpillar-row-text {
+  display: grid;
+  gap: 0.15rem;
+  min-width: 0;
+  flex: 1 1 0;
+}
+.caterpillar-row-name {
+  font-weight: 700;
+}
+.caterpillar-row-look,
+.caterpillar-when {
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+.caterpillar-row-go {
+  align-self: center;
+  color: var(--ink-soft);
+}
+/* The card on an animal's page: the photograph beside its description, the
+   year as twelve cells under both. */
+.caterpillar-body {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+}
+.caterpillar-body .plant-hero {
+  float: none;
+  margin: 0;
+  flex: 0 0 auto;
+}
+.caterpillar-pictured,
+.caterpillar-count {
+  margin: 0.4rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+.month-strip {
+  grid-template-columns: repeat(12, 1fr);
+  margin-top: 0.8rem;
+}
+
 /* An animal's plants, region by region. One stack on a phone; on a laptop the
    regions flow down two columns and then across, so a page of six short lists
    fills both halves of the window instead of leaving an orphan card per region.

@@ -47,6 +47,8 @@ import { supportIcon, relianceIcon } from "../components/support-icon";
 import { plantThumb } from "../components/plant-thumb";
 import { sectionHeading, sectionTitle } from "../components/section-link";
 import { keystoneIcon } from "../components/keystone-icon";
+import { caterpillarSection } from "../components/caterpillars";
+import { caterpillarOf } from "../lib/caterpillars";
 import { wildlifeNearbySection } from "../components/wildlife-nearby";
 import { wildlifeThumb, wildlifeHero, wildlifeIcon, wildlifeSilhouette } from "../components/wildlife-thumb";
 import { conservationFooter, conservationNote } from "../components/conservation-note";
@@ -695,6 +697,10 @@ export async function renderWildlife(main: HTMLElement, param?: string): Promise
       ]),
     ]),
   );
+
+  // What its caterpillar looks like — the stage a gardener finds on the plant.
+  const young = caterpillarOf(w, byRegion.map((g) => g.region.meta.id));
+  if (young) main.append(caterpillarSection(young));
 
   // "See it near you" — real iNaturalist sightings of this animal near the user
   // (or in a region it's found in). Null for informal groups with no single taxon.

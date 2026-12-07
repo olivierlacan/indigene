@@ -235,7 +235,7 @@ export function caterpillarLede(): HTMLElement {
  * partnership — the claim is only that a native rarely loses much, and that
  * what it loses feeds the birds.
  */
-function caterpillarWhy(): HTMLElement {
+export function caterpillarWhy(): HTMLElement {
   const source = (href: string, label: string): HTMLElement =>
     el("a", { href, target: "_blank", rel: "noopener" }, label);
   return el("button", {

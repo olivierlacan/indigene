@@ -1518,6 +1518,15 @@ export const en = {
   "plant.wildlifeItBrings": "Wildlife it brings in: ",
   // Over each group of animals on a plant's page: how those animals use it.
   // The animals are the subject, so each is a plural verb phrase.
+  "caterpillar.listTitle": "Caterpillars to look for",
+  "caterpillar.listLede": "Chewed leaves mean this plant is feeding someone.",
+  "caterpillar.title": "The caterpillar",
+  "caterpillar.photoName": "{animal} caterpillar",
+  "caterpillar.pictured": "Pictured: ",
+  "caterpillar.seenIn": "{region}: {months}.",
+  "caterpillar.count": "Caterpillar sightings there: {n} (iNaturalist).",
+  "caterpillar.monthRange": "{from} to {to}",
+  "caterpillar.allYear": "all year",
   "plant.feeds.host": "Raise caterpillars on it",
   "plant.feeds.nectar": "Drink its nectar",
   "plant.feeds.berries": "Eat its berries",

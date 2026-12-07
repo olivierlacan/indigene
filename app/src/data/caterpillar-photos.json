@@ -1,0 +1,332 @@
+{
+  "american-lady": {
+    "pnw": {
+      "photoId": 330345844,
+      "observationId": 188700194,
+      "observer": "joyous",
+      "license": "cc-by-sa",
+      "attribution": "(c) joyous, some rights reserved (CC BY-SA)",
+      "observedOn": "2023-10-23",
+      "place": "Quail Ln, Ilwaco, WA, US",
+      "taxonName": "Vanessa virginiensis",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330345844/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330345844/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330345844/large.jpg"
+    }
+  },
+  "anise-swallowtail": {
+    "pnw": {
+      "photoId": 131916784,
+      "observationId": 80482538,
+      "observer": "auntie_em27",
+      "license": "cc-by-nc",
+      "attribution": "(c) auntie_em27, some rights reserved (CC BY-NC)",
+      "observedOn": "2021-05-26",
+      "place": "Columbia River Gorge National Scenic Area, Underwood, WA, US",
+      "taxonName": "Papilio zelicaon",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131916784/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131916784/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131916784/large.jpg"
+    }
+  },
+  "california-tortoiseshell": {
+    "pnw": {
+      "photoId": 526669792,
+      "observationId": 292661896,
+      "observer": "shirleymorrison",
+      "license": "cc0",
+      "attribution": "no rights reserved",
+      "observedOn": "2025-06-24",
+      "place": "Okanagan-Similkameen, BC, Canada",
+      "taxonName": "Nymphalis californica",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/526669792/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/526669792/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/526669792/large.jpg"
+    }
+  },
+  "ceanothus-silkmoth": {
+    "pnw": {
+      "photoId": 221233741,
+      "observationId": 130120692,
+      "observer": "squiddly",
+      "license": "cc-by-nc",
+      "attribution": "(c) squiddly, some rights reserved (CC BY-NC)",
+      "observedOn": "2021-08-13",
+      "place": "Metro Vancouver, BC, Canada",
+      "taxonName": "Hyalophora euryalus",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/221233741/square.jpeg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/221233741/medium.jpeg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/221233741/large.jpeg"
+    }
+  },
+  "clodius-parnassian": {
+    "pnw": {
+      "photoId": 72167615,
+      "observationId": 45510794,
+      "observer": "limefiasco",
+      "license": "cc-by-nc",
+      "attribution": "(c) C.H., some rights reserved (CC BY-NC)",
+      "observedOn": "2020-05-04",
+      "place": "Zigzag, OR 97049, USA",
+      "taxonName": "Parnassius clodius claudianus",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72167615/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72167615/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72167615/large.jpg"
+    }
+  },
+  "echo-azure": {
+    "pnw": {
+      "photoId": 20678334,
+      "observationId": 13983941,
+      "observer": "thomasbarbin",
+      "license": "cc-by-nc",
+      "attribution": "(c) Thomas Barbin, some rights reserved (CC BY-NC)",
+      "observedOn": "2018-07-01",
+      "place": "Capital, BC, Canada",
+      "taxonName": "Celastrina echo",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20678334/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20678334/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20678334/large.jpg"
+    }
+  },
+  "gray-hairstreak": {
+    "pnw": {
+      "photoId": 665644875,
+      "observationId": 364617912,
+      "observer": "nicolleto",
+      "license": "cc-by-nc",
+      "attribution": "(c) Nicollet Overby (\"Nature In Perspective\"), some rights reserved (CC BY-NC)",
+      "observedOn": "2026-05-22",
+      "place": "Five Corners, WA, USA",
+      "taxonName": "Strymon melinus",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/665644875/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/665644875/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/665644875/large.jpg"
+    }
+  },
+  "greater-fritillaries": {
+    "pnw": {
+      "photoId": 531123635,
+      "observationId": 295048892,
+      "observer": "laughingjims",
+      "license": "cc-by-nc",
+      "attribution": "(c) James Conway, some rights reserved (CC BY-NC)",
+      "observedOn": "2025-06-28",
+      "place": "Wasco County, US-OR, US",
+      "taxonName": "Argynnis cybele",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/531123635/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/531123635/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/531123635/large.jpg"
+    }
+  },
+  "lorquins-admiral": {
+    "pnw": {
+      "photoId": 408051360,
+      "observationId": 229849816,
+      "observer": "aleclee",
+      "license": "cc-by-nc",
+      "attribution": "(c) aleclee, some rights reserved (CC BY-NC)",
+      "observedOn": "2024-07-16",
+      "place": "Pheasant Ln, View Royal, BC, CA",
+      "taxonName": "Limenitis lorquini",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408051360/square.jpeg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408051360/medium.jpeg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408051360/large.jpeg"
+    }
+  },
+  "monarch": {
+    "pnw": {
+      "photoId": 111483582,
+      "observationId": 68794698,
+      "observer": "kwinn",
+      "license": "cc-by-nc",
+      "attribution": "(c) Quinn Colling, some rights reserved (CC BY-NC)",
+      "observedOn": "2015-07-15",
+      "place": "N Buchanan Ave, Portland, OR, US",
+      "taxonName": "Danaus plexippus",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111483582/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111483582/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111483582/large.jpg"
+    }
+  },
+  "mosses-elfin": {
+    "pnw": {
+      "photoId": 75132084,
+      "observationId": 47370817,
+      "observer": "catchang",
+      "license": "cc-by-nc",
+      "attribution": "(c) Cat Chang, some rights reserved (CC BY-NC)",
+      "observedOn": "2020-05-25",
+      "place": "California, US",
+      "taxonName": "Callophrys mossii marinensis",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75132084/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75132084/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75132084/large.jpg"
+    }
+  },
+  "mourning-cloak": {
+    "pnw": {
+      "photoId": 222346558,
+      "observationId": 130719728,
+      "observer": "liamragan",
+      "license": "cc-by-nc",
+      "attribution": "(c) Liam Ragan, some rights reserved (CC BY-NC)",
+      "observedOn": "2022-08-13",
+      "place": "Capital, BC, Canada",
+      "taxonName": "Nymphalis antiopa",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/222346558/square.jpeg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/222346558/medium.jpeg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/222346558/large.jpeg"
+    }
+  },
+  "painted-lady": {
+    "pnw": {
+      "photoId": 293365099,
+      "observationId": 169226622,
+      "observer": "birdernaturalist",
+      "license": "cc-by-nc-sa",
+      "attribution": "(c) Rich Hoyer, some rights reserved (CC BY-NC-SA)",
+      "observedOn": "2023-06-24",
+      "place": "NW John Fremont St, Bend, OR, US",
+      "taxonName": "Vanessa cardui",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/293365099/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/293365099/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/293365099/large.jpg"
+    }
+  },
+  "pale-swallowtail": {
+    "pnw": {
+      "photoId": 720338292,
+      "observationId": 393025175,
+      "observer": "yeoldfaithful",
+      "license": "cc-by-nc",
+      "attribution": "(c) yeoldfaithful, some rights reserved (CC BY-NC)",
+      "observedOn": "2026-08-20",
+      "place": "San Juan Islands National Monument, Friday Harbor, WA, US",
+      "taxonName": "Papilio eurymedon",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720338292/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720338292/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720338292/large.jpg"
+    }
+  },
+  "pine-white": {
+    "pnw": {
+      "photoId": 286663111,
+      "observationId": 165595259,
+      "observer": "gwenlh",
+      "license": "cc-by-nc",
+      "attribution": "(c) Gwen L'Hirondelle, some rights reserved (CC BY-NC)",
+      "observedOn": "2023-06-04",
+      "place": "Squamish-Lillooet, British Columbia, Canada",
+      "taxonName": "Neophasia menapia",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286663111/square.jpeg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286663111/medium.jpeg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286663111/large.jpeg"
+    }
+  },
+  "polyphemus-moth": {
+    "pnw": {
+      "photoId": 435034524,
+      "observationId": 243927862,
+      "observer": "shnadeau",
+      "license": "cc-by-nc",
+      "attribution": "(c) shnadeau, some rights reserved (CC BY-NC)",
+      "observedOn": "2024-09-24",
+      "place": "Saanich",
+      "taxonName": "Antheraea polyphemus",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435034524/square.jpeg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435034524/medium.jpeg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435034524/large.jpeg"
+    }
+  },
+  "propertius-duskywing": {
+    "pnw": {
+      "photoId": 722092638,
+      "observationId": 393924838,
+      "observer": "karenrichards",
+      "license": "cc-by-nc",
+      "attribution": "(c) Karen Richards, some rights reserved (CC BY-NC)",
+      "observedOn": "2026-08-23",
+      "place": "Lane County, OR, USA",
+      "taxonName": "Erynnis propertius",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/722092638/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/722092638/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/722092638/large.jpg"
+    }
+  },
+  "red-admiral": {
+    "pnw": {
+      "photoId": 2878331,
+      "observationId": 2578618,
+      "observer": "mikepatterson",
+      "license": "cc-by-nc",
+      "attribution": "(c) Mike Patterson, some rights reserved (CC BY-NC)",
+      "observedOn": "2013-09-02",
+      "place": "Netul Trail, Lewis and Clark NHP",
+      "taxonName": "Vanessa atalanta",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2878331/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2878331/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2878331/large.jpg"
+    }
+  },
+  "variable-checkerspot": {
+    "pnw": {
+      "photoId": 633232629,
+      "observationId": 347309742,
+      "observer": "mshrm_wanderer",
+      "license": "cc-by-nc",
+      "attribution": "(c) Rachel Roberts, some rights reserved (CC BY-NC)",
+      "observedOn": "2026-03-23",
+      "place": "Outback Loop, Grants Pass, OR, US",
+      "taxonName": "Euphydryas chalcedona",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/633232629/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/633232629/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/633232629/large.jpg"
+    }
+  },
+  "west-coast-lady": {
+    "pnw": {
+      "photoId": 720413867,
+      "observationId": 393063763,
+      "observer": "swellborn7",
+      "license": "cc-by-nc",
+      "attribution": "(c) S. Wellborn, some rights reserved (CC BY-NC)",
+      "observedOn": "2026-05-26",
+      "place": "Rat Ck Rd., Lane County, OR, USA",
+      "taxonName": "Vanessa annabella",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720413867/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720413867/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720413867/large.jpg"
+    }
+  },
+  "western-tiger-swallowtail": {
+    "pnw": {
+      "photoId": 158663589,
+      "observationId": 95562625,
+      "observer": "pnwcactus",
+      "license": "cc-by-nc",
+      "attribution": "(c) Meg Meyer, some rights reserved (CC BY-NC)",
+      "observedOn": "2021-09-20",
+      "place": "Black Diamond, WA, US",
+      "taxonName": "Papilio rutulus",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/158663589/square.jpg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/158663589/medium.jpg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/158663589/large.jpg"
+    }
+  },
+  "white-lined-sphinx": {
+    "pnw": {
+      "photoId": 434194357,
+      "observationId": 243495228,
+      "observer": "gwendolynwill",
+      "license": "cc-by-nc",
+      "attribution": "(c) Gwendolyn Williams, some rights reserved (CC BY-NC)",
+      "observedOn": "2024-09-22",
+      "place": "Mt Newton Cross Road, East Saanich 2, BC, CA",
+      "taxonName": "Hyles lineata",
+      "thumbUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434194357/square.jpeg",
+      "mediumUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434194357/medium.jpeg",
+      "largeUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434194357/large.jpeg"
+    }
+  }
+}

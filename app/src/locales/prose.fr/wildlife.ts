@@ -20,6 +20,8 @@ export const WILDLIFE_FR: ProseTable = {
   // Papillons de jour — Amérique du Nord.
   // -------------------------------------------------------------------------
   "Danaus plexippus": {
+    caterpillar:
+      "Annelée de noir, de blanc et de jaune, avec une paire de longs filaments noirs à chaque bout. Les œufs sont pondus un à un sous les feuilles d'asclépiade, et la chenille mange feuilles et fleurs.",
     blurb:
       "Le célèbre migrateur orange et noir. Ses chenilles ne peuvent manger qu'une seule chose — l'asclépiade — si bien que pas d'asclépiade veut dire pas de monarques, un point c'est tout. Les adultes refont aussi le plein sur de nombreuses fleurs d'automne pendant leur long trajet vers le sud.",
   },
@@ -56,22 +58,32 @@ export const WILDLIFE_FR: ProseTable = {
       "Un papillon pâle au vol bas des clairières ensoleillées et humides de Floride. Ses chenilles se nourrissent de Stachytarpheta et de bacopa.",
   },
   "Papilio rutulus": {
+    caterpillar:
+      "Vert-jaune, avec un avant renflé qui porte un faux œil de chaque côté : un anneau noir autour d'un point bleu. Elle se repose sur un tapis de soie dans une feuille enroulée.",
     blurb:
       "Le grand papillon à queues jaune des jardins et des bords de cours d'eau de l'Ouest, de la Colombie-Britannique à San Diego. Ses chenilles se nourrissent des feuilles de saules, de peupliers, de platanes et de l'érable à grandes feuilles.",
   },
   "Papilio eurymedon": {
+    caterpillar:
+      "Verte, bleutée en dessous, avec une large bande noire bordée de jaune derrière son avant renflé aux faux yeux. Elle se repose sur un tapis de soie dans une feuille enroulée.",
     blurb:
       "Un papillon à queues crème et noir des pentes plus sèches de l'Ouest. Ses chenilles grandissent sur l'holodisque et les céanothes.",
   },
   "Erynnis propertius": {
+    caterpillar:
+      "Vert pâle mouchetée de blanc, avec une fine ligne jaune sur chaque flanc et une tête brune tachée de beige. Arrivée à sa taille, elle passe l'hiver avant de se nymphoser.",
     blurb:
       "Une petite hespérie brune du pays des chênes de l'Ouest — les prairies à chêne de Garry au nord, les boisements de chêne vert de Californie au sud. Ses chenilles ne mangent que du chêne, et elle s'efface à mesure que ces habitats s'effacent.",
   },
   "Vanessa virginiensis": {
+    caterpillar:
+      "Noire à taches rouges et blanches, aux épines noires ramifiées, avec des rayures noires et jaunes entre les segments. Elle vit seule dans un nid de feuilles, et souvent de l'inflorescence, liées de soie.",
     blurb:
       "Un papillon orange et noir portant au revers deux gros ocelles bleus. Ses chenilles mangent les immortelles et les antennaires, en se cachant dans les feuilles laineuses et leur propre soie.",
   },
   "Vanessa atalanta": {
+    caterpillar:
+      "Noire mouchetée de blanc, aux épines noires, avec une ligne jaune interrompue sur chaque flanc. Les jeunes vivent dans une feuille d'ortie repliée, les plus âgées dans plusieurs feuilles liées de soie.",
     blurb:
       "Des ailes noires barrées d'une bande écarlate, et une hardiesse inhabituelle — il se pose volontiers sur un bras. Ses chenilles vivent repliées à l'intérieur d'une feuille d'ortie cousue de soie, ce qui fait qu'un coin d'orties laissé sur pied vaut bien plus qu'il n'en a l'air.",
   },
@@ -84,30 +96,44 @@ export const WILDLIFE_FR: ProseTable = {
       "Un papillon à queues sombre, poudré de bleu-vert, chez lui partout où poussent le benjoin et le sassafras. Sa chenille est l'une des choses les plus étranges d'un jardin de l'est : vert vif, avec deux énormes faux yeux, cachée le jour dans une feuille qu'elle a roulée en tube.",
   },
   "Limenitis lorquini": {
+    caterpillar:
+      "Bossue et tachée de blanc, avec une grosse bosse orange et une paire de cornes épineuses derrière la tête. À mi-croissance, elle passe l'hiver dans une feuille roulée.",
     blurb:
       "Un papillon noir à bande blanche et bouts d'ailes orange, avec l'habitude de venir à votre rencontre. Il chasse un oiseau, ou une personne, hors de son bout de berge, puis revient planer jusqu'au même rameau.",
   },
   "Papilio zelicaon": {
+    caterpillar:
+      "Les jeunes sont noires et blanches, comme une fiente d'oiseau ; les plus âgées sont vertes à bandes noires ponctuées d'orange. Les jeunes mangent les feuilles, les plus âgées les fleurs.",
     blurb:
       "Le machaon jaune et noir des coteaux californiens, qu'on voit souvent tournoyer au sommet d'une colline — les mâles s'y rassemblent pour attendre les femelles. Ses chenilles mangent des plantes de la famille de la carotte et se dressent pour brandir une corne orange fourchue quand quelque chose les dérange.",
   },
   "#grass-skippers": {
+    caterpillar:
+      "La chenille du Cercyonis pegala est vert clair et finement velue, avec une ligne jaune sur chaque flanc. Comme celle de l'Ochlodes sylvanoides, elle éclot à la fin de l'été et attend le printemps dans l'herbe pour se nourrir.",
     blurb:
       "Les petites hespéries orange qui filent à travers une prairie, et les satyres et tristans brun tendre qui y volent mollement. Leurs chenilles mangent des graminées et des laîches, et elles passent l'hiver blotties au fond d'une graminée indigène en touffe.",
   },
   "Argynnis spp.": {
+    caterpillar:
+      "Noire à gris foncé et épineuse, jusqu'à 45 mm de long. Elle éclot à l'automne, ne mange rien avant le printemps, puis se nourrit de feuilles de violette ; à sa taille, elle lie des feuilles en tente pour s'y nymphoser.",
     blurb:
       "Les grands papillons orange des prés de l'Ouest, au revers constellé d'argent. Chacun grandit sur les violettes et sur rien d'autre — et la femelle pond en fin d'été, sur un sol sec où les violettes ont déjà disparu, pour des chenilles qui dorment tout l'hiver avant de manger.",
   },
   "Callophrys mossii": {
+    caterpillar:
+      "Rouge ou jaune, sur les orpins. Les jeunes creusent les feuilles charnues, les plus âgées montent sur les fleurs, parfois accompagnées de fourmis.",
     blurb:
       "Un petit papillon gris-brun, facile à dépasser sans le voir, qui vole aux premières semaines douces du printemps autour des affleurements rocheux, des talus de route et des falaises. Ses chenilles mangent les orpins indigènes et à peu près rien d'autre : il vit donc exactement là où vit l'orpin — une pellicule de terre sur du rocher — et nulle part entre les deux.",
   },
   "Icaricia, Callophrys & others": {
+    caterpillar:
+      "On les trouve sur les fleurs et les graines en formation des ériogones, le plus souvent soignées par des fourmis. Dans l'État de Washington, trois espèces de fourmis ont été vues à l'œuvre.",
     blurb:
       "Les petits papillons des terrains chauds et secs — des azurés grands comme un ongle, et des théclas verts qu'on prend pour des papillons de nuit. Toute une série d'entre eux élèvent leurs chenilles sur les sarrasins sauvages indigènes, plusieurs sur rien d'autre : quelques pieds sur un talus pauvre et ensoleillé valent donc plus qu'un massif de fleurs à nectar.",
   },
   "Nymphalis antiopa": {
+    caterpillar:
+      "Noire et épineuse, avec de fins points blancs et une rangée de taches rouge orangé sur le dos, jusqu'à cinq centimètres de long. Elles mangent ensemble dans une toile et peuvent dépouiller une branche ; leurs épines peuvent irriter la peau.",
     blurb:
       "Un papillon chocolat foncé bordé d'un crème déchiqueté, avec une ligne de taches bleues à l'intérieur de la bordure. C'est souvent le premier papillon de l'année ici, parce qu'il n'est allé nulle part : il passe l'hiver adulte derrière une écorce décollée et sort avant qu'une seule fleur ne soit ouverte. Ses chenilles se nourrissent de saule, de peuplier et de bouleau.",
   },
@@ -608,6 +634,8 @@ export const WILDLIFE_FR: ProseTable = {
       "Des papillons de nuit qu'on ne trouve qu'en Nouvelle-Zélande, dont les chenilles arpenteuses mangent les frondes des fougères, fougères arborescentes comprises. Un coin d'ombre plein de fougères leur sert de foyer.",
   },
   "Neophasia menapia": {
+    caterpillar:
+      "Vert velours foncé, avec une ligne blanc crème sur chaque flanc. Elle vit haut dans la cime, et descend au bout d'un fil de soie se nymphoser au pied de l'arbre.",
     blurb:
       "Un papillon blanc aux ailes bordées de noir qui vit haut dans les conifères et tournoie autour des cimes à la fin de l'été. Ses chenilles mangent des aiguilles — de pin surtout, mais aussi de douglas et de sapin de Vancouver — puis descendent au bout d'un fil de soie pour se nymphoser.",
   },
@@ -616,22 +644,32 @@ export const WILDLIFE_FR: ProseTable = {
       "Un petit écureuil brun-roux et bruyant des forêts de conifères du Nord-Ouest, qui houspille quiconque approche de son arbre. Il coupe des cônes verts tout l'automne, les entrepose en tas humides et vit de leurs graines tout l'hiver.",
   },
   "Antheraea polyphemus": {
+    caterpillar:
+      "Vert vif et dodue, avec des soies à base rouge et un trait oblique noir et argent près de la queue. Elle se nourrit seule, mange la feuille entière puis coupe le pétiole, qui tombe ; le cocon reste pendu à un rameau tout l'hiver.",
     blurb:
       "Un énorme bombyx fauve portant sur chaque aile postérieure un ocelle transparent, qu'il dévoile à tout ce qui le dérange. Ses chenilles grossissent, vertes et dodues, sur le chêne, l'érable, le saule et le bouleau ; l'adulte n'a pas de bouche fonctionnelle et vit environ une semaine.",
   },
   "Nymphalis californica": {
+    caterpillar:
+      "Noire, avec deux raies jaune pâle sur le dos, de courts poils blancs et des épines jaune orangé. Les jeunes mangent ensemble, et certaines années elles dépouillent des peuplements entiers de céanothes.",
     blurb:
       "Un papillon orange taché de noir aux bordures sombres, célèbre pour ses années d'abondance, quand des nuées franchissent les cols de montagne. Ses chenilles mangent les céanothes et presque rien d'autre, et les adultes passent l'hiver blottis sous une écorce ou dans une fente de rocher.",
   },
   "Vanessa annabella": {
+    caterpillar:
+      "Elle vit et se nourrit dans un nid de soie sur une feuille de mauve : c'est le nid qu'il faut chercher. Les œufs sont pondus un à un sur le dessus de la feuille.",
     blurb:
       "Un papillon orange et noir, petit cousin occidental de la belle-dame, qui reste sur place au lieu de migrer. Ses chenilles mangent des mauves — sidalcées, mauves arbustives — à l'abri d'une petite tente de soie et de feuilles.",
   },
   "Strymon melinus": {
+    caterpillar:
+      "Vert clair à brun rosé, avec de pâles traits obliques, et le plus souvent de la couleur de ce qu'elle mange. Les jeunes mangent fleurs et fruits ; les plus âgées passent parfois aux feuilles.",
     blurb:
       "Un petit papillon gris-bleu, avec de fines queues et une tache orange sur chaque aile postérieure. Il frotte ses queues l'une contre l'autre pour qu'un oiseau frappe une fausse tête, et ses chenilles mangent les fleurs et les graines de nombreuses plantes, surtout des mauves et des légumineuses.",
   },
   "Hyles lineata": {
+    caterpillar:
+      "Jusqu'à huit centimètres de long, une corne à la queue, noire, jaune ou verte avec des lignes jaunes. On la remarque surtout à sa taille, traversant un sol nu pour s'enterrer et se nymphoser.",
     blurb:
       "Un sphinx rapide et massif, une bande rose sur chaque aile postérieure, qu'on voit souvent au crépuscule planer devant les fleurs comme un colibri. Ses grosses chenilles mangent des épilobes, des onagres et bien d'autres plantes.",
   },
@@ -646,5 +684,28 @@ export const WILDLIFE_FR: ProseTable = {
   "Satyrium titus": {
     blurb:
       "Un petit papillon brun, sans queues, avec une rangée de taches rouge corail sous chaque aile postérieure. Ses chenilles mangent les cerisiers et pruniers sauvages, la nuit, et les adultes se pressent sur les fleurs d'asclépiade en juillet.",
+  },
+  // -------------------------------------------------------------------------
+  // Chenilles seules : le paragraphe de l'animal n'est pas encore traduit.
+  // -------------------------------------------------------------------------
+  "Celastrina echo": {
+    caterpillar:
+      "Blanche, chaque segment légèrement renflé, et posée sur les boutons floraux plutôt que sur les feuilles. Elle mange les boutons et les fleurs qui s'ouvrent, souvent accompagnée de fourmis.",
+  },
+  "Vanessa cardui": {
+    caterpillar:
+      "Noire et épineuse, avec de petits points blancs et de l'orange à la base de chaque épine. Elle vit et se nourrit dans un nid de soie tissé sur la feuille.",
+  },
+  "Parnassius clodius": {
+    caterpillar:
+      "Noire, avec une seule rangée de taches jaunes de chaque côté du dos. Elle se nourrit la nuit au pied de la plante, si bien qu'on la voit rarement.",
+  },
+  "Hyalophora euryalus": {
+    caterpillar:
+      "Grande et verte, avec des rangées d'épines en bouton : jaunes ou orange près de la tête, blanches le long du corps. Elle tisse son cocon sur un rameau extérieur de la plante qui l'a nourrie.",
+  },
+  "Euphydryas chalcedona": {
+    caterpillar:
+      "Marbrée de noir et de blanc, avec trois rangées de courtes épines noires posées sur de l'orange. Elles mangent ensemble dans un nid de soie, et passent l'hiver à mi-croissance sous les pierres ou la litière.",
   },
 };

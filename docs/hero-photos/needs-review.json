@@ -51,14 +51,6 @@
     },
     {
       "subject": "alternative",
-      "id": "iris-pseudacorus",
-      "name": "Iris pseudacorus",
-      "taxonId": 47779,
-      "reason": "chosen photo 132791736 is all rights reserved",
-      "gallery": "https://www.inaturalist.org/taxa/47779/browse_photos"
-    },
-    {
-      "subject": "alternative",
       "id": "lantana-montevidensis",
       "name": "Lantana montevidensis",
       "taxonId": 77624,
@@ -139,18 +131,10 @@
     },
     {
       "subject": "invasive",
-      "id": "ailanthus-altissima",
-      "name": "Ailanthus altissima",
-      "taxonId": 57278,
-      "reason": "chosen photo 21400202 is all rights reserved",
-      "gallery": "https://www.inaturalist.org/taxa/57278/browse_photos"
-    },
-    {
-      "subject": "invasive",
       "id": "alliaria-petiolata",
       "name": "Alliaria petiolata",
       "taxonId": 56061,
-      "reason": "chosen photo 189247854 is all rights reserved",
+      "reason": "chosen photo 3542548 is cc-by-nc-nd",
       "gallery": "https://www.inaturalist.org/taxa/56061/browse_photos"
     },
     {
@@ -203,14 +187,6 @@
     },
     {
       "subject": "invasive",
-      "id": "iris-pseudacorus",
-      "name": "Iris pseudacorus",
-      "taxonId": 47779,
-      "reason": "chosen photo 132791736 is all rights reserved",
-      "gallery": "https://www.inaturalist.org/taxa/47779/browse_photos"
-    },
-    {
-      "subject": "invasive",
       "id": "ligustrum-lucidum",
       "name": "Ligustrum lucidum",
       "taxonId": 77740,
@@ -224,14 +200,6 @@
       "taxonId": 48537,
       "reason": "chosen photo 65701886 is cc-by-nc-nd",
       "gallery": "https://www.inaturalist.org/taxa/48537/browse_photos"
-    },
-    {
-      "subject": "invasive",
-      "id": "lythrum-salicaria",
-      "name": "Lythrum salicaria",
-      "taxonId": 61321,
-      "reason": "chosen photo 595616547 is all rights reserved",
-      "gallery": "https://www.inaturalist.org/taxa/61321/browse_photos"
     },
     {
       "subject": "invasive",
@@ -267,14 +235,6 @@
     },
     {
       "subject": "lookalike",
-      "id": "ailanthus-altissima",
-      "name": "Ailanthus altissima",
-      "taxonId": 57278,
-      "reason": "chosen photo 21400202 is all rights reserved",
-      "gallery": "https://www.inaturalist.org/taxa/57278/browse_photos"
-    },
-    {
-      "subject": "lookalike",
       "id": "ardisia-crenata",
       "name": "Ardisia crenata",
       "taxonId": 158586,
@@ -304,14 +264,6 @@
       "taxonId": 469711,
       "reason": "chosen photo 138313646 is all rights reserved",
       "gallery": "https://www.inaturalist.org/taxa/469711/browse_photos"
-    },
-    {
-      "subject": "lookalike",
-      "id": "lythrum-salicaria",
-      "name": "Lythrum salicaria",
-      "taxonId": 61321,
-      "reason": "chosen photo 595616547 is all rights reserved",
-      "gallery": "https://www.inaturalist.org/taxa/61321/browse_photos"
     },
     {
       "subject": "plant",

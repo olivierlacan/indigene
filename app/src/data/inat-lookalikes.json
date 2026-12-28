@@ -26,6 +26,15 @@
     "attribution": "(c) tauntonguy02780, some rights reserved (CC BY-NC), uploaded by tauntonguy02780",
     "color": "#567634"
   },
+  "ailanthus-altissima": {
+    "taxonId": 57278,
+    "photoId": 148499118,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148499118/square.jpeg",
+    "observer": "Miguel Afonso",
+    "license": "cc-by-nc",
+    "attribution": "(c) Miguel Afonso, some rights reserved (CC BY-NC), uploaded by Miguel Afonso",
+    "color": "#70664a"
+  },
   "asclepias-curassavica": {
     "taxonId": 75602,
     "photoId": 133647238,
@@ -133,6 +142,15 @@
     "license": "cc-by",
     "attribution": "(c) Andrew Conboy, some rights reserved (CC BY), uploaded by Andrew Conboy",
     "color": "#537240"
+  },
+  "lythrum-salicaria": {
+    "taxonId": 61321,
+    "photoId": 397743695,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397743695/square.jpg",
+    "observer": "brodo",
+    "license": "cc-by-nc",
+    "attribution": "(c) brodo, some rights reserved (CC BY-NC)",
+    "color": "#a79c70"
   },
   "miscanthus-sinensis": {
     "taxonId": 165474,

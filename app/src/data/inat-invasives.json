@@ -1,4 +1,13 @@
 {
+  "ailanthus-altissima": {
+    "taxonId": 57278,
+    "photoId": 148499118,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148499118/square.jpeg",
+    "observer": "Miguel Afonso",
+    "license": "cc-by-nc",
+    "attribution": "(c) Miguel Afonso, some rights reserved (CC BY-NC), uploaded by Miguel Afonso",
+    "color": "#70664a"
+  },
   "ardisia-elliptica": {
     "taxonId": 158587,
     "photoId": 39977935,
@@ -143,6 +152,15 @@
     "attribution": "(c) John Barkla, some rights reserved (CC BY), uploaded by John Barkla",
     "color": "#58503e"
   },
+  "iris-pseudacorus": {
+    "taxonId": 47779,
+    "photoId": 930459,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/930459/square.jpg",
+    "observer": "roy pilcher",
+    "license": "cc-by-nc",
+    "attribution": "(c) roy pilcher, some rights reserved (CC BY-NC), uploaded by roy pilcher",
+    "color": "#8f9048"
+  },
   "jacobaea-vulgaris": {
     "taxonId": 62498,
     "photoId": 48560335,
@@ -178,6 +196,15 @@
     "license": "cc-by",
     "attribution": "(c) mfeaver, some rights reserved (CC BY), uploaded by mfeaver",
     "color": "#7e730a"
+  },
+  "lythrum-salicaria": {
+    "taxonId": 61321,
+    "photoId": 397743695,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397743695/square.jpg",
+    "observer": "brodo",
+    "license": "cc-by-nc",
+    "attribution": "(c) brodo, some rights reserved (CC BY-NC)",
+    "color": "#a79c70"
   },
   "melia-azedarach": {
     "taxonId": 53720,

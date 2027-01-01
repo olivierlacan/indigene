@@ -3795,7 +3795,7 @@ export const REGISTRY: RegistryEntry[] = [
       "gbif": "2650669",
       "usda": "ASSC11",
       "itis": "192155",
-      "inat": "156224",
+      "inat": "129105",
       "wikidata": "Q1130272",
       "indigene": "asplenium-scolopendrium"
     },
@@ -4191,7 +4191,7 @@ export const REGISTRY: RegistryEntry[] = [
       "ipni": "17054720-1",
       "wfo": "wfo-0001110262",
       "gbif": "8577717",
-      "inat": "61002",
+      "inat": "1115464",
       "wikidata": "Q15607118",
       "indigene": "athyrium-cyclosorum"
     },
@@ -6622,7 +6622,7 @@ export const REGISTRY: RegistryEntry[] = [
       "wfo": "wfo-0000588816",
       "gbif": "3054296",
       "usda": "CAOV2",
-      "itis": "19242",
+      "itis": "19243",
       "inat": "54791",
       "wikidata": "Q2601238",
       "indigene": "carya-ovata"
@@ -7393,7 +7393,7 @@ export const REGISTRY: RegistryEntry[] = [
       "wfo": "wfo-0000599740",
       "gbif": "6428353",
       "usda": "CHAN9",
-      "itis": "510710",
+      "itis": "510756",
       "inat": "564969",
       "wikidata": "Q160104",
       "indigene": "chamaenerion-angustifolium"
@@ -10734,7 +10734,7 @@ export const REGISTRY: RegistryEntry[] = [
       "gbif": "2959128",
       "usda": "DOPE2",
       "itis": "820410",
-      "inat": "338632",
+      "inat": "1154342",
       "wikidata": "Q2710476",
       "indigene": "dorycnium-pentaphyllum"
     },
@@ -11058,7 +11058,7 @@ export const REGISTRY: RegistryEntry[] = [
       "ipni": "578324-1",
       "wfo": "wfo-0000658823",
       "gbif": "3851686",
-      "inat": "210945",
+      "inat": "1471799",
       "wikidata": "Q6425982",
       "indigene": "dysoxylum-spectabile"
     },
@@ -11608,7 +11608,7 @@ export const REGISTRY: RegistryEntry[] = [
       "ipni": "332092-2",
       "wfo": "wfo-0000671633",
       "gbif": "5682465",
-      "inat": "56308",
+      "inat": "56306",
       "wikidata": "Q248958",
       "indigene": "erica-carnea"
     },
@@ -20258,7 +20258,7 @@ export const REGISTRY: RegistryEntry[] = [
       "wfo": "wfo-0000245324",
       "gbif": "5341411",
       "usda": "MOFI",
-      "itis": "565311",
+      "itis": "32284",
       "inat": "85320",
       "wikidata": "Q1521039",
       "indigene": "monarda-fistulosa"
@@ -21138,7 +21138,7 @@ export const REGISTRY: RegistryEntry[] = [
       "gbif": "8049341",
       "usda": "OSRE",
       "itis": "17218",
-      "inat": "200042",
+      "inat": "82303",
       "wikidata": "Q733398",
       "indigene": "osmunda-regalis"
     },
@@ -23099,7 +23099,7 @@ export const REGISTRY: RegistryEntry[] = [
       "gbif": "5285053",
       "usda": "PIPO",
       "itis": "183365",
-      "inat": "81248",
+      "inat": "48461",
       "wikidata": "Q460523",
       "indigene": "pinus-ponderosa"
     },
@@ -24459,7 +24459,7 @@ export const REGISTRY: RegistryEntry[] = [
       "ipni": "776891-1",
       "wfo": "wfo-0000928244",
       "gbif": "6362904",
-      "itis": "195735",
+      "itis": "22455",
       "inat": "78699",
       "wikidata": "Q149382",
       "indigene": "populus-trichocarpa"
@@ -25462,6 +25462,7 @@ export const REGISTRY: RegistryEntry[] = [
       "wfo": "wfo-0000289039",
       "gbif": "2927376",
       "usda": "PYVI",
+      "itis": "32670",
       "inat": "154473",
       "wikidata": "Q7262902",
       "indigene": "pycnanthemum-virginianum"
@@ -25500,7 +25501,7 @@ export const REGISTRY: RegistryEntry[] = [
       "wfo": "wfo-0000983612",
       "gbif": "5362445",
       "itis": "836798",
-      "inat": "367265",
+      "inat": "338408",
       "wikidata": "Q149332",
       "indigene": "pyrus-pyraster"
     },
@@ -29544,7 +29545,7 @@ export const REGISTRY: RegistryEntry[] = [
       "gbif": "2888723",
       "usda": "SARA2",
       "itis": "35326",
-      "inat": "362526",
+      "inat": "57824",
       "wikidata": "Q157276",
       "indigene": "sambucus-racemosa"
     },
@@ -30061,7 +30062,7 @@ export const REGISTRY: RegistryEntry[] = [
       "ipni": "384361-1",
       "wfo": "wfo-0001065176",
       "gbif": "3761291",
-      "inat": "323867",
+      "inat": "1497018",
       "wikidata": "Q7448647",
       "indigene": "selliera-radicans"
     },
@@ -31125,7 +31126,7 @@ export const REGISTRY: RegistryEntry[] = [
       "gbif": "3013206",
       "usda": "SODO5",
       "itis": "505296",
-      "inat": "198878",
+      "inat": "1277867",
       "wikidata": "Q159558",
       "indigene": "sorbus-domestica"
     },
@@ -31166,7 +31167,7 @@ export const REGISTRY: RegistryEntry[] = [
       "gbif": "3012567",
       "usda": "SOTO9",
       "itis": "836670",
-      "inat": "198879",
+      "inat": "1277891",
       "wikidata": "Q147459",
       "indigene": "sorbus-torminalis"
     },
